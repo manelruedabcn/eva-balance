@@ -7,6 +7,7 @@ import {SessionsPage} from "../app/SessionsPage";
 import {PrivacyPage} from "../app/PrivacyPage";
 import {AboutPage} from "../app/AboutPage";
 import {LntPage} from "../app/LntPage";
+import {BarrasPage} from "../app/BarrasPage";
 import {BlogArticle,BlogIndex,getBlogPost} from "../app/BlogPages";
 
 const pages: Record<string, React.ComponentType> = {
@@ -17,6 +18,7 @@ const pages: Record<string, React.ComponentType> = {
   "/privacidad/": PrivacyPage,
   "/sobre-eva/": AboutPage,
   "/la-nueva-terapia-barcelona/": LntPage,
+  "/barras-de-access-barcelona/": BarrasPage,
 };
 
 export function render(pathname: string) {

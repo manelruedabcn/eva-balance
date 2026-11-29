@@ -11,6 +11,7 @@ const routes = [
   ["/sesiones/", "dist/sesiones/index.html"],
   ["/sobre-eva/", "dist/sobre-eva/index.html"],
   ["/la-nueva-terapia-barcelona/", "dist/la-nueva-terapia-barcelona/index.html"],
+  ["/barras-de-access-barcelona/", "dist/barras-de-access-barcelona/index.html"],
   ["/blog/", "dist/blog/index.html"],
   ...posts.map(post=>[`/blog/${post.slug}/`,`dist/blog/${post.slug}/index.html`]),
 ];
