@@ -1,0 +1,5 @@
+import {Heart,PageShell,whatsapp} from "./SiteShell";
+
+export function NotFoundPage(){return <PageShell><main className="not-found-page">
+<section className="conversation-cta" style={{minHeight:"60vh",display:"flex",flexDirection:"column",justifyContent:"center",alignItems:"center"}}><Heart/><p className="section-kicker">Error 404</p><h1>Esta página<br/><em>no está aquí.</em></h1><p>Puede que el enlace haya cambiado. Te dejamos por dónde seguir:</p><div className="hero-actions" style={{justifyContent:"center",flexWrap:"wrap"}}><a className="light-button" href="/">Ir al inicio</a><a className="light-button" href="/sesiones/">Sesiones con Eva</a><a className="light-button" href="/blog/">Blog</a></div><p style={{marginTop:"24px"}}><a href="/la-nueva-terapia-barcelona/" style={{textDecoration:"underline"}}>La Nueva Terapia en Barcelona</a> · <a href="/barras-de-access-barcelona/" style={{textDecoration:"underline"}}>Barras de Access en Barcelona</a> · <a href={whatsapp} target="_blank" rel="nofollow noopener noreferrer" style={{textDecoration:"underline"}}>Hablar con Eva</a></p></section>
+</main></PageShell>}
