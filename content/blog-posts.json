@@ -222,7 +222,8 @@
   {
     "slug": "regular-el-sistema-nervioso-lnt",
     "title": "Regular el sistema nervioso: qué hay detrás de la tendencia y qué puede aportar la LNT®",
-    "description": "Por qué se habla tanto de regular el sistema nervioso, qué significa de verdad, qué gestos sencillos ayudan y cómo encaja una sesión de LNT® con Eva en Barcelona o Sitges.",
+    "seoTitle": "Regular el sistema nervioso: qué es y qué aporta la LNT®",
+    "description": "Qué significa regular el sistema nervioso, qué gestos sencillos ayudan y cómo encaja una sesión de LNT® con Eva en Barcelona o Sitges.",
     "date": "2026-11-19",
     "category": "Autocuidado",
     "readingTime": "6 min",
@@ -282,6 +283,7 @@
   {
     "slug": "invierno-cerrar-el-ano-con-calma",
     "title": "Invierno y fin de año: cerrar el ciclo sin llegar con la batería a cero",
+    "seoTitle": "Invierno y fin de año: cerrar el ciclo con calma",
     "description": "Ideas para vivir diciembre con menos prisa: elegir qué celebraciones caben, un ritual sencillo de cierre de año y cómo cuidar tu energía en invierno.",
     "date": "2026-11-19",
     "category": "Rituales e intención",
@@ -335,6 +337,7 @@
   {
     "slug": "fuerza-vital-lnt",
     "title": "Fuerza vital: qué significa en la LNT® y por qué no es lo mismo que tener energía",
+    "seoTitle": "Fuerza vital en la LNT®: qué significa y por qué importa",
     "description": "Qué entiende la LNT® por fuerza vital y energía libre, por qué puedes sentirte sin fuerzas aunque no te falte energía y cómo se trabaja en una sesión con Eva.",
     "date": "2026-11-14",
     "category": "LNT® y Barras de Access",
@@ -388,7 +391,8 @@
   {
     "slug": "congestiones-energeticas-lnt",
     "title": "Congestiones energéticas: qué son según la LNT® y cómo se viven en una sesión",
-    "description": "Qué llama la LNT® congestión energética, cómo se relaciona con las experiencias difíciles y por qué en las sesiones aparecen patrones que se repiten. Explicado con claridad y sin promesas.",
+    "seoTitle": "Congestiones energéticas en la LNT®: qué son",
+    "description": "Qué llama la LNT® congestión energética, cómo se relaciona con las experiencias difíciles y por qué aparecen patrones en las sesiones. Sin promesas.",
     "date": "2026-11-14",
     "category": "LNT® y Barras de Access",
     "readingTime": "6 min",
@@ -442,7 +446,7 @@
   {
     "slug": "volver-a-la-fuente-lnt",
     "title": "Volver a la Fuente: qué quiere decir esta idea en la LNT®",
-    "description": "Qué significa en la LNT® «volver a la Fuente», por qué habla de coherencia en lugar de corregir el cuerpo y cómo se traduce en una sesión. Una explicación clara y sin misticismo.",
+    "description": "Qué significa «volver a la Fuente» en la LNT®, por qué habla de coherencia y no de corregir el cuerpo, y cómo se traduce en una sesión.",
     "date": "2026-11-14",
     "category": "LNT® y Barras de Access",
     "readingTime": "5 min",
@@ -495,7 +499,8 @@
   {
     "slug": "evolucion-movimientos-lnt",
     "title": "Cómo cambian los movimientos en la LNT®: de la intensidad a la calma",
-    "description": "Por qué los movimientos de una sesión de LNT® pueden ser intensos al principio y más suaves después, cómo lo explica el método con el yin y el yang, y qué hacer si te preocupan.",
+    "seoTitle": "Movimientos en la LNT®: de la intensidad a la calma",
+    "description": "Por qué los movimientos de una sesión de LNT® pueden ser intensos al principio y más suaves después, y qué hacer si te preocupan.",
     "date": "2026-11-14",
     "category": "LNT® y Barras de Access",
     "readingTime": "6 min",
@@ -548,6 +553,7 @@
   {
     "slug": "barras-de-access-que-son-y-como-es-una-sesion",
     "title": "Barras de Access: qué son, para qué sirven y cómo es una sesión",
+    "seoTitle": "Barras de Access: qué son y para qué sirven",
     "description": "Qué son las Barras de Access, los 32 puntos de la cabeza, para qué se usan, contraindicaciones y cómo es una sesión con Eva en Barcelona (Eixample) y Sitges.",
     "date": "2026-10-16",
     "category": "LNT® y Barras de Access",
@@ -617,6 +623,7 @@
   {
     "slug": "barras-de-access-opiniones",
     "title": "Barras de Access: opiniones y si funcionan, una mirada honesta",
+    "seoTitle": "Barras de Access: opiniones y si funcionan",
     "description": "Opiniones sobre las Barras de Access: qué cuentan quienes las prueban, qué dice la investigación, por qué hay quien habla de fraude y cómo elegir con criterio.",
     "date": "2026-10-16",
     "category": "LNT® y Barras de Access",
@@ -717,6 +724,7 @@
   {
     "slug": "terapias-energeticas-sanacion-energetica",
     "title": "Terapias energéticas y sanación energética: qué son y cómo elegir",
+    "seoTitle": "Sanación y terapias energéticas: qué son",
     "description": "Qué son las terapias energéticas, qué significa «sanación energética», tipos (LNT®, Barras de Access, Reiki) y cómo elegir terapeuta en Barcelona y Sitges.",
     "date": "2026-10-16",
     "category": "LNT® y Barras de Access",
@@ -917,6 +925,7 @@
   {
     "slug": "estres-laboral-pausas-y-limites",
     "title": "Estrés laboral: pausas y límites antes de llegar al agotamiento",
+    "seoTitle": "Estrés laboral: pausas y límites antes del agotamiento",
     "description": "Ideas realistas para reconocer la sobrecarga laboral, introducir pausas y poner límites sin esperar a no poder más.",
     "date": "2026-10-05",
     "category": "Autocuidado",

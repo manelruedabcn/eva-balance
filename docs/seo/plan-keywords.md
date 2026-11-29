@@ -19,6 +19,7 @@ entre páginas propias.
 | sanación energética, terapeuta energética, terapias energéticas, tipos de terapias energéticas, terapia energética a distancia, terapia de bienestar, terapias naturales y bienestar | ~1.100 | `/blog/terapias-energeticas-sanacion-energetica/` |
 | terapia energética LNT, la nueva terapia LNT, qué es la LNT | ~20 | `/blog/que-es-lnt-como-es-una-sesion/` (ya existe) |
 | la nueva terapia barcelona / sitges, terapia LNT barcelona, terapeuta LNT, sesión LNT precio, LNT a distancia | volumen bajo en el planificador, pero con competencia local real (nov 2026) | `/la-nueva-terapia-barcelona/` (servicio local) |
+| lnt sitges, la nueva terapia sitges, barras de access sitges, terapeuta / terapias sitges, terapias Vilanova / Garraf | volumen bajo, competencia local baja | `/terapias-sitges/` (servicio local, nov 2026) |
 
 ## Descartadas (no son servicios de Eva)
 

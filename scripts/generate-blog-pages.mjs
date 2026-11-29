@@ -3,7 +3,7 @@ import {resolve} from "node:path";
 
 const posts=JSON.parse(await readFile(resolve("content/blog-posts.json"),"utf8"));
 
-function shell({title,description,canonical,jsonLd}){return `<!doctype html>
+function shell({title,description,canonical,jsonLd,h1}){return `<!doctype html>
 <html lang="es">
   <head>
     <meta charset="UTF-8" />
@@ -28,7 +28,7 @@ function shell({title,description,canonical,jsonLd}){return `<!doctype html>
     <title>${title}</title>
   </head>
   <body>
-    <div id="root"><main><h1>${title.replace(" | Eva Balance","")}</h1><p>${description}</p></main></div>
+    <div id="root"><main><h1>${h1??title.replace(" | Eva Balance","")}</h1><p>${description}</p></main></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>`}
@@ -49,17 +49,21 @@ for(const post of posts){
   // Si el artículo trae preguntas frecuentes, se declaran también como FAQPage.
   const faq=post.faq??[];
   const jsonLd=faq.length?{"@context":"https://schema.org","@graph":[{...article,"@context":undefined},{"@type":"FAQPage","mainEntity":faq.map(item=>({"@type":"Question","name":item.q,"acceptedAnswer":{"@type":"Answer","text":item.a}}))}]}:article;
+  // Title SEO: el título corto (seoTitle) si existe; la marca solo si cabe en 60 caracteres.
+  const base=post.seoTitle??post.title;
+  const seoTitle=`${base} | Eva Balance`.length<=60?`${base} | Eva Balance`:base;
   await writeFile(resolve(directory,"index.html"),shell({
-    title:`${post.title} | Eva Balance`,
+    title:seoTitle,
     description:post.description,
     canonical,
     jsonLd,
+    h1:post.title,
   }));
 }
 
 // Sitemap generado automáticamente: cada artículo nuevo de content/blog-posts.json entra solo.
 const latest=posts.map(post=>post.date).sort().at(-1);
-const staticUrls=[["/","1.0",latest],["/sesiones/","0.9",latest],["/sobre-eva/","0.8",latest],["/la-nueva-terapia-barcelona/","0.9",latest],["/barras-de-access-barcelona/","0.9",latest],["/productos/","0.8",latest],["/protect/","0.5",latest],["/blog/","0.8",latest]];
+const staticUrls=[["/","1.0",latest],["/sesiones/","0.9",latest],["/sobre-eva/","0.8",latest],["/la-nueva-terapia-barcelona/","0.9",latest],["/barras-de-access-barcelona/","0.9",latest],["/terapias-sitges/","0.9",latest],["/productos/","0.8",latest],["/protect/","0.5",latest],["/blog/","0.8",latest]];
 const urls=[...staticUrls,...posts.map(post=>[`/blog/${post.slug}/`,"0.7",post.date])];
 await writeFile(resolve("public/sitemap.xml"),`<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
