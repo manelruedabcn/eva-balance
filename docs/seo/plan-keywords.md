@@ -15,7 +15,7 @@ entre páginas propias.
 | barras de access, barras access, barras de axes (error ortográfico), las barras de access, barras de access consciousness, barras de access que es / que son / para que sirve / significado, puntos / 32 puntos, técnica / método, Gary Douglas, contraindicaciones, efectos secundarios, a distancia, online | ~1.600 | `/blog/barras-de-access-que-son-y-como-es-una-sesion/` (pilar) |
 | barras de access opiniones, opiniones reales, funciona / funcionan, fraude, farsa, ciencia, científico, resultados | ~130 | `/blog/barras-de-access-opiniones/` |
 | barras de access precio, precio sesión, sesión de barras de access, sesiones de barras | ~140 | `/blog/barras-de-access-precio/` |
-| terapia barras de access, barra de access terapia, terapia de barras, terapeuta de barras, barras de access cerca de mí | ~350 | `/sesiones/` (servicio + precio + ubicación) |
+| terapia barras de access, barra de access terapia, terapia de barras, terapeuta de barras, barras de access cerca de mí, barras de access barcelona / sitges | ~350 | `/barras-de-access-barcelona/` (servicio local, nov 2026) |
 | sanación energética, terapeuta energética, terapias energéticas, tipos de terapias energéticas, terapia energética a distancia, terapia de bienestar, terapias naturales y bienestar | ~1.100 | `/blog/terapias-energeticas-sanacion-energetica/` |
 | terapia energética LNT, la nueva terapia LNT, qué es la LNT | ~20 | `/blog/que-es-lnt-como-es-una-sesion/` (ya existe) |
 | la nueva terapia barcelona / sitges, terapia LNT barcelona, terapeuta LNT, sesión LNT precio, LNT a distancia | volumen bajo en el planificador, pero con competencia local real (nov 2026) | `/la-nueva-terapia-barcelona/` (servicio local) |

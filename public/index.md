@@ -6,7 +6,7 @@ Eva Balance reúne dos caminos distintos unidos por una misma forma de cuidarte:
 
 Un espacio de acompañamiento individual y grupal mediante LNT® y Barras de Access Consciousness®. Las sesiones pueden ser presenciales en Barcelona (Eixample) y Sitges, o a distancia.
 
-[Conocer las sesiones](https://eva-balance.com/sesiones/)
+[Conocer las sesiones](https://eva-balance.com/sesiones/) · [La Nueva Terapia en Barcelona y Sitges](https://eva-balance.com/la-nueva-terapia-barcelona/) · [Barras de Access en Barcelona y Sitges](https://eva-balance.com/barras-de-access-barcelona/)
 
 ## Productos con intención
 

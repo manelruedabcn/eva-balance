@@ -19,6 +19,7 @@ export default defineConfig({
         blog: resolve(__dirname, "blog/index.html"),
         sobreEva: resolve(__dirname, "sobre-eva/index.html"),
         lnt: resolve(__dirname, "la-nueva-terapia-barcelona/index.html"),
+        barras: resolve(__dirname, "barras-de-access-barcelona/index.html"),
         ...blogInputs,
       },
     },
